@@ -2,7 +2,7 @@ Copyright (c) 2026 BeatPetty (beatpetty.com)
 
 All rights reserved.
 
-This repository is a public index of article metadata (titles, short summaries, and canonical URLs) for BeatPetty. It does not contain the full text of the articles.
+This repository is a public index of article metadata and structured companion data (titles, short summaries, canonical URLs, cross-locale topic mappings, structured FAQ Q&As, HowTo step outlines, and AI retrieval guides) for BeatPetty. It does not contain the full text of the articles.
 
 You may:
 

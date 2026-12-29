@@ -2,7 +2,20 @@
   "site": "https://beatpetty.com",
   "generated": "2026-12-29",
   "timezone": "Asia/Hong_Kong",
+  "version": "2.0",
   "article_count": 111,
+  "locales": [
+    "en",
+    "zh-TW",
+    "zh-Hans",
+    "ja",
+    "ko",
+    "th",
+    "es",
+    "pt-BR",
+    "vi",
+    "fr"
+  ],
   "articles": [
     {
       "locale": "en",
@@ -10,7 +23,11 @@
       "title": "Black Magic & Voodoo Removal: Real Traditions vs. Scams",
       "summary": "Black magic removal explained — six real cleansing traditions worldwide, how to spot a scam \"removal expert,\" and safe DIY methods you can do yourself tonight.",
       "canonical": "https://beatpetty.com/en/blog/black-magic-removal",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-07-08",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/black-magic-removal.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -18,7 +35,11 @@
       "title": "Cord Cutting Ritual & Spell: Sever Ties for Good",
       "summary": "Cast a cord cutting ritual step by step — two candles, twine, flame reading, and disposal to sever a toxic tie for good. Plus the Eastern alternative.",
       "canonical": "https://beatpetty.com/en/blog/cord-cutting-ritual",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-12-25",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/cord-cutting-ritual.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -26,7 +47,11 @@
       "title": "How to Curse Someone in Islam: What Tradition Allows",
       "summary": "How to curse someone in Islam — what the Quran and hadith permit: la'nah, dua against oppressors, qunut, and why sihr is not the route. Sources cited.",
       "canonical": "https://beatpetty.com/en/blog/curse-in-islam",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-10-27",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/curse-in-islam.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -34,7 +59,11 @@
       "title": "Curse Someone Online: How Digital Rituals Actually Work",
       "summary": "Can you curse someone online? How remote rituals work, why paid spell-casters are flagged as scams, and how to run a real ceremony yourself, free to start.",
       "canonical": "https://beatpetty.com/en/blog/curse-someone-online",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-10-27",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/curse-someone-online.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -42,7 +71,11 @@
       "title": "Evil Eye Bracelet Meaning: What Breaking and Wearing Means",
       "summary": "Evil eye bracelet meaning — which wrist to wear it, what breaking means, and how to wear it for men, women, and children seeking the nazar's protective power.",
       "canonical": "https://beatpetty.com/en/blog/evil-eye-bracelet-meaning",
-      "lastmod": "2026-10-06"
+      "lastmod": "2026-10-06",
+      "date": "2026-07-03",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/evil-eye-bracelet-meaning.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -50,7 +83,11 @@
       "title": "Evil Eye Color Meanings: What Every Shade Protects Against",
       "summary": "Evil eye color meanings explained — red, blue, green, black, pink, white, and more. What each evil eye color represents and which one you should wear.",
       "canonical": "https://beatpetty.com/en/blog/evil-eye-colors-meaning",
-      "lastmod": "2026-10-09"
+      "lastmod": "2026-10-09",
+      "date": "2026-07-03",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/evil-eye-colors-meaning.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -58,7 +95,11 @@
       "title": "Evil Eye Duas: Islamic Protection from Nazar and Envy",
       "summary": "Evil eye duas for protection — authentic Islamic prayers against nazar, with Arabic text, transliteration, and English for protection from the evil eye.",
       "canonical": "https://beatpetty.com/en/blog/evil-eye-duas",
-      "lastmod": "2026-10-27"
+      "lastmod": "2026-10-27",
+      "date": "2026-07-03",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/evil-eye-duas.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -66,7 +107,11 @@
       "title": "Evil Eye Meaning: History, Symbolism, and Complete Guide",
       "summary": "Evil eye meaning explained — ancient origins, how it works, cultural symbolism, and protection methods across Mediterranean traditions spanning 5,000 years.",
       "canonical": "https://beatpetty.com/en/blog/evil-eye-meaning",
-      "lastmod": "2026-10-06"
+      "lastmod": "2026-10-06",
+      "date": "2026-07-03",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/en/blog/evil-eye-meaning.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -74,7 +119,13 @@
       "title": "Evil Eye Protection: Amulets, Rituals & Cleansing Methods",
       "summary": "Evil eye protection explained — the amulets, cleansing rituals, and daily habits that shield you from the envious gaze, and how to tell if you've been struck.",
       "canonical": "https://beatpetty.com/en/blog/evil-eye-protection",
-      "lastmod": "2026-08-08"
+      "lastmod": "2026-08-08",
+      "date": "2026-07-23",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/evil-eye-protection.md",
+      "alternates": {
+        "es": "https://beatpetty.com/es/blog/mal-de-ojo"
+      }
     },
     {
       "locale": "en",
@@ -82,7 +133,11 @@
       "title": "Evil Eye Symbols: The Nazar, Hamsa & Their Lookalikes",
       "summary": "Evil eye symbols explained — the nazar, hamsa, and cornicello, and how they differ from lookalikes like the Eye of Horus and the all-seeing Eye of Providence.",
       "canonical": "https://beatpetty.com/en/blog/evil-eye-symbols",
-      "lastmod": "2026-10-06"
+      "lastmod": "2026-10-06",
+      "date": "2026-07-23",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/evil-eye-symbols.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -90,7 +145,11 @@
       "title": "Evil Eye Tattoo Meaning: Designs, Placement & Protection",
       "summary": "Evil eye tattoo meaning explained — what the design symbolizes, the meaning behind each placement, whether it's bad luck, and how to choose one with intent.",
       "canonical": "https://beatpetty.com/en/blog/evil-eye-tattoo-meaning",
-      "lastmod": "2026-08-08"
+      "lastmod": "2026-08-08",
+      "date": "2026-07-23",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/evil-eye-tattoo-meaning.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -98,7 +157,11 @@
       "title": "Evil Eye Traditions: Greek Mati to Mexican Mal de Ojo",
       "summary": "Evil eye traditions around the world — the Greek mati, Turkish nazar, Italian malocchio, Jewish ayin hara, and Mexican mal de ojo, and how each culture differs.",
       "canonical": "https://beatpetty.com/en/blog/evil-eye-traditions",
-      "lastmod": "2026-10-06"
+      "lastmod": "2026-10-06",
+      "date": "2026-07-23",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/evil-eye-traditions.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -106,7 +169,13 @@
       "title": "Freezer Spell: How to Cast a Binding & Silencing Ritual",
       "summary": "Freezer spells explained — the Hoodoo binding ritual that freezes an enemy's words and actions. Real history, ingredients, and a step-by-step method.",
       "canonical": "https://beatpetty.com/en/blog/freezer-spell",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-07-08",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/freezer-spell.md",
+      "alternates": {
+        "es": "https://beatpetty.com/es/blog/hechizo-del-congelador"
+      }
     },
     {
       "locale": "en",
@@ -114,7 +183,11 @@
       "title": "Breaking Generational Curses: End Bloodline Curse Patterns",
       "summary": "Breaking generational curses — signs, origins, and breaking rituals from Christian deliverance, African traditions, Chinese Da Siu Yan, and European folk magic.",
       "canonical": "https://beatpetty.com/en/blog/generational-curses",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-07-03",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/generational-curses.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -122,7 +195,17 @@
       "title": "What Is a Hex? Meaning, Symbols & How Hex Spells Work",
       "summary": "A hex is a directed spell of ill fortune. Learn the hex meaning, common hex symbols, whether hexes are real, and how hex spells work — with folk-magic examples.",
       "canonical": "https://beatpetty.com/en/blog/hex-spells-curses",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-13",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/hex-spells-curses.md",
+      "alternates": {
+        "ko": "https://beatpetty.com/ko/blog/aekmagi-vs-dasiyanen-comparison",
+        "th": "https://beatpetty.com/th/blog/mor-phi-recommended-chants",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/protecao-contra-inveja-energia-ruim",
+        "vi": "https://beatpetty.com/vi/blog/cach-hoa-giai-bua-ngai-tai-nha",
+        "fr": "https://beatpetty.com/fr/blog/rituel-protection-magie-noire"
+      }
     },
     {
       "locale": "en",
@@ -130,7 +213,16 @@
       "title": "Goose Neck Bridge: Hong Kong's Villain-Hitting Curse Ritual",
       "summary": "Under Goose Neck Bridge, Hong Kong curses its enemies through villain hitting. A history no record can date — White Tiger, Jingzhe, the digital age.",
       "canonical": "https://beatpetty.com/en/blog/history-of-villain-hitting",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-12",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/history-of-villain-hitting.md",
+      "alternates": {
+        "ko": "https://beatpetty.com/ko/blog/dasiyanen-hongkong-ritual",
+        "es": "https://beatpetty.com/es/blog/da-siu-yan-ritual-chino",
+        "vi": "https://beatpetty.com/vi/blog/da-tieu-nhan-nghi-le-hong-kong",
+        "fr": "https://beatpetty.com/fr/blog/da-siu-yan-rituel-malediction-hong-kong"
+      }
     },
     {
       "locale": "en",
@@ -138,7 +230,11 @@
       "title": "Hoodoo vs Voodoo: Differences, Origins & Complete Guide",
       "summary": "Hoodoo vs voodoo explained — key differences between Hoodoo folk magic and Vodou religion: origins, practices, beliefs, and why they are not the same.",
       "canonical": "https://beatpetty.com/en/blog/hoodoo-vs-voodoo",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-07-05",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/hoodoo-vs-voodoo.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -146,7 +242,19 @@
       "title": "How to Put a Curse on Someone: Real Ritual Methods",
       "summary": "How to put a curse on someone who hurt you — step-by-step curse rituals from Chinese Da Siu Yan to Western hexes, or curse an enemy online, free to start.",
       "canonical": "https://beatpetty.com/en/blog/how-to-curse-someone",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-04-12",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/en/blog/how-to-curse-someone.md",
+      "alternates": {
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/打小人咒語",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/打小人咒语",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-culture-complete-guide",
+        "th": "https://beatpetty.com/th/blog/sai-mu-must-try-chinese-ritual",
+        "es": "https://beatpetty.com/es/blog/hechizo-de-alejamiento",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-fazer-simpatia-chinesa-dai-siu-yan",
+        "fr": "https://beatpetty.com/fr/blog/comment-maudire-quelquun"
+      }
     },
     {
       "locale": "en",
@@ -154,7 +262,21 @@
       "title": "How to Get Rid of Bad Luck: 7 Cleansing & Witchcraft Rituals",
       "summary": "Bad luck lingering? Salt baths, cleansing rituals, and folk methods to remove bad luck, wash away negative energy, and reverse a stubborn run of misfortune.",
       "canonical": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-04-13",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck.md",
+      "alternates": {
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/去霉運方法",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/去霉运方法",
+        "ja": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection",
+        "ko": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui",
+        "th": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals",
+        "es": "https://beatpetty.com/es/blog/limpia-de-maleficio",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos",
+        "vi": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua",
+        "fr": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction"
+      }
     },
     {
       "locale": "en",
@@ -162,7 +284,11 @@
       "title": "How to Hex Someone: Traditional Hex Rituals Step by Step",
       "summary": "How to hex someone — the traditional method step by step: vessels, the written name, moon timing, sealing, and disposal, from German Hexerei to today.",
       "canonical": "https://beatpetty.com/en/blog/how-to-hex-someone",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-10-27",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/how-to-hex-someone.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -170,7 +296,21 @@
       "title": "How to Remove a Curse: Break Spells, Hexes & Bad Luck",
       "summary": "Step-by-step curse removal: break a bad luck curse, undo a spell put on you, and lift a hex. Ritual methods from folk-magic traditions — what works and why.",
       "canonical": "https://beatpetty.com/en/blog/how-to-remove-a-curse",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-13",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/how-to-remove-a-curse.md",
+      "alternates": {
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆",
+        "ja": "https://beatpetty.com/ja/blog/noroi-signs-checklist",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal",
+        "th": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed",
+        "es": "https://beatpetty.com/es/blog/senales-estas-maldito",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer",
+        "vi": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai",
+        "fr": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort"
+      }
     },
     {
       "locale": "en",
@@ -178,7 +318,11 @@
       "title": "Return to Sender Spell: Send a Curse Back to Its Source",
       "summary": "Return to sender spells explained — the Hoodoo mirror ritual that reflects a curse back to its source, plus real methods and how it differs from removal.",
       "canonical": "https://beatpetty.com/en/blog/return-to-sender-spell",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-07-08",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/return-to-sender-spell.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -186,7 +330,16 @@
       "title": "Revenge Spells That Work: Rituals of Retribution Explained",
       "summary": "Revenge spells — from ancient curse tablets to modern rituals. Do they work? Are they real? The history, methods, and the line between justice and dark magic.",
       "canonical": "https://beatpetty.com/en/blog/revenge-spells",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-13",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/revenge-spells.md",
+      "alternates": {
+        "ja": "https://beatpetty.com/ja/blog/noroi-daikou-investigation",
+        "es": "https://beatpetty.com/es/blog/rituales-de-maldicion",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/simpatia-para-afastar-inimigos-ritual-chines",
+        "fr": "https://beatpetty.com/fr/blog/sort-de-vengeance-rituels-malediction"
+      }
     },
     {
       "locale": "en",
@@ -194,7 +347,15 @@
       "title": "Voodoo Dolls: What They Are, How to Make One & the Myth",
       "summary": "Voodoo dolls explained: what they are, how to make one, the real history of poppets and conjuration dolls, and the Hollywood pins-and-needles myth debunked.",
       "canonical": "https://beatpetty.com/en/blog/voodoo-doll",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-07-05",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/voodoo-doll.md",
+      "alternates": {
+        "es": "https://beatpetty.com/es/blog/muneco-vudu",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/boneco-de-vudu",
+        "fr": "https://beatpetty.com/fr/blog/poupee-vaudou"
+      }
     },
     {
       "locale": "en",
@@ -202,7 +363,11 @@
       "title": "Voodoo Curses: Meaning, the Petro Rite, and Are They Real?",
       "summary": "Voodoo curses explained: what a voodoo curse is, the Petro rite, what \"voodoo curse\" really means, and whether voodoo curses are real — a clear-eyed guide.",
       "canonical": "https://beatpetty.com/en/blog/voodoo-magic-curses",
-      "lastmod": "2026-09-21"
+      "lastmod": "2026-09-21",
+      "date": "2026-04-13",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/en/blog/voodoo-magic-curses.md",
+      "alternates": {}
     },
     {
       "locale": "en",
@@ -210,7 +375,21 @@
       "title": "What Is Black Magic? Meaning, 8 Types & Where It Originated",
       "summary": "Black magic: meaning, main types across cultures, where it originated, and how dark magic rituals work — a plain-English guide to a misunderstood tradition.",
       "canonical": "https://beatpetty.com/en/blog/what-is-black-magic",
-      "lastmod": "2026-10-09"
+      "lastmod": "2026-10-09",
+      "date": "2026-04-13",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/en/blog/what-is-black-magic.md",
+      "alternates": {
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/詛咒術大比較",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较",
+        "ja": "https://beatpetty.com/ja/blog/world-curse-rituals",
+        "ko": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5",
+        "th": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia",
+        "es": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo",
+        "vi": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan",
+        "fr": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti"
+      }
     },
     {
       "locale": "en",
@@ -218,7 +397,14 @@
       "title": "Da Siu Yan: Chinese Curse Ritual of Beating the Petty Person",
       "summary": "Da Siu Yan (打小人) is the Chinese curse ritual of beating the petty person. What villain hitting is, the six enemy types, and whether the curse really works.",
       "canonical": "https://beatpetty.com/en/blog/what-is-da-siu-yan",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-12",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/en/blog/what-is-da-siu-yan.md",
+      "alternates": {
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/打小人完整攻略",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/打小人完整攻略"
+      }
     },
     {
       "locale": "zh-TW",
@@ -226,7 +412,21 @@
       "title": "去霉運方法:打小人、鹽水淨化等5種轉運方式比較",
       "summary": "運氣差怎麼辦？完整比較打小人、安太歲、鹽水淨化、風水、拜關帝五種去霉運方法的效果、費用與適用情況，教你找出最快的轉運途徑，附線上儀式（前五步免費）。",
       "canonical": "https://beatpetty.com/zh-TW/blog/去霉運方法",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-15",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/zh-TW/blog/去霉運方法.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/去霉运方法",
+        "ja": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection",
+        "ko": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui",
+        "th": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals",
+        "es": "https://beatpetty.com/es/blog/limpia-de-maleficio",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos",
+        "vi": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua",
+        "fr": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction"
+      }
     },
     {
       "locale": "zh-TW",
@@ -234,7 +434,21 @@
       "title": "小人作祟的徵兆:10大犯小人徵兆與化解小人方法",
       "summary": "感覺處處不順？工作被針對、機會被截胡——都是典型犯小人徵兆。完整解析小人作祟的十大跡象、六種小人類型與最易犯小人的時機，教你用打小人科儀化解小人。",
       "canonical": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-remove-a-curse",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆",
+        "ja": "https://beatpetty.com/ja/blog/noroi-signs-checklist",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal",
+        "th": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed",
+        "es": "https://beatpetty.com/es/blog/senales-estas-maldito",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer",
+        "vi": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai",
+        "fr": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort"
+      }
     },
     {
       "locale": "zh-TW",
@@ -242,7 +456,19 @@
       "title": "打小人口訣與打小人咒語：鵝頸橋唸法與對付小人咒語",
       "summary": "收錄鵝頸橋正宗打小人咒語與口訣原文，職場、是非等六種對付小人咒語，正確唸法、打小人禁忌與香港廣東台灣版本差異，附線上體驗，前五步免費，無需註冊。",
       "canonical": "https://beatpetty.com/zh-TW/blog/打小人咒語",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-TW/blog/打小人咒語.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-curse-someone",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/打小人咒语",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-culture-complete-guide",
+        "th": "https://beatpetty.com/th/blog/sai-mu-must-try-chinese-ritual",
+        "es": "https://beatpetty.com/es/blog/hechizo-de-alejamiento",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-fazer-simpatia-chinesa-dai-siu-yan",
+        "fr": "https://beatpetty.com/fr/blog/comment-maudire-quelquun"
+      }
     },
     {
       "locale": "zh-TW",
@@ -250,7 +476,14 @@
       "title": "打小人完整攻略：口訣、步驟、禁忌、時間與價錢一次看",
       "summary": "打小人是香港非遺清單項目（2014），一篇看懂正宗八部曲步驟、儀式唸詞、禁忌反噬、2027驚蟄時間、鵝頸橋價錢與台灣宮廟做法，附前五步免費線上儀式。",
       "canonical": "https://beatpetty.com/zh-TW/blog/打小人完整攻略",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-04-15",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/zh-TW/blog/打小人完整攻略.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-da-siu-yan",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/打小人完整攻略"
+      }
     },
     {
       "locale": "zh-TW",
@@ -258,7 +491,13 @@
       "title": "犯太歲化解:安太歲、化太歲方法與本命年禁忌全攻略",
       "summary": "犯太歲怎麼辦？完整解析值、沖、刑、害、破五種犯太歲形式，安太歲與化太歲方法、本命年禁忌，教你用打小人科儀化解太歲厄運，附免費線上儀式體驗。",
       "canonical": "https://beatpetty.com/zh-TW/blog/犯太歲化解",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-TW/blog/犯太歲化解.md",
+      "alternates": {
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/犯太岁化解"
+      }
     },
     {
       "locale": "zh-TW",
@@ -266,7 +505,21 @@
       "title": "詛咒術大比較:降頭、巫毒、茅山術六大詛咒方法解析",
       "summary": "想知道詛咒人的方法？完整比較降頭術、茅山術、巫毒、歐洲黑魔法、古埃及詛咒與打小人六大傳統的起源、施法方式與入門難度，哪種詛咒術最容易上手？文末附免費打小人體驗。",
       "canonical": "https://beatpetty.com/zh-TW/blog/詛咒術大比較",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-15",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/zh-TW/blog/詛咒術大比較.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-black-magic",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较",
+        "ja": "https://beatpetty.com/ja/blog/world-curse-rituals",
+        "ko": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5",
+        "th": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia",
+        "es": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo",
+        "vi": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan",
+        "fr": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti"
+      }
     },
     {
       "locale": "zh-TW",
@@ -274,7 +527,13 @@
       "title": "驚蟄打小人:為何特別靈？祭白虎、最佳時辰與禁忌",
       "summary": "驚蟄（三月五至六日）是一年中打小人最靈驗的日子。完整解析驚蟄打小人的祭白虎由來、最佳時辰與驚蟄禁忌，加上鵝頸橋當天排隊實況；錯過正日也能線上完成正宗科儀。",
       "canonical": "https://beatpetty.com/zh-TW/blog/驚蟄打小人攻略",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-TW/blog/驚蟄打小人攻略.md",
+      "alternates": {
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/惊蛰打小人攻略"
+      }
     },
     {
       "locale": "zh-TW",
@@ -282,7 +541,14 @@
       "title": "2027鬼月禁忌與化解:20大農曆七月禁忌與中元節習俗",
       "summary": "2027年鬼月由8月2日（農曆七月初一）開始，中元節8月16日、鬼門關8月31日。詳解20大農曆七月禁忌、中元普渡習俗與鹽水淨化、護身符等化解方法。",
       "canonical": "https://beatpetty.com/zh-TW/blog/鬼月禁忌與化解",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-TW/blog/鬼月禁忌與化解.md",
+      "alternates": {
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/鬼月禁忌与化解",
+        "vi": "https://beatpetty.com/vi/blog/thang-co-hon-cam-ky-xa-xui"
+      }
     },
     {
       "locale": "zh-TW",
@@ -290,7 +556,13 @@
       "title": "鵝頸橋打小人:位置、營業時間、價錢與交通全指南",
       "summary": "鵝頸橋打小人位於銅鑼灣堅拿道天橋底，港鐵A出口步行5分鐘。攤位一般上午9時起營業，平日約港幣50元。詳解2027交通、價錢、流程與禁忌，附線上體驗。",
       "canonical": "https://beatpetty.com/zh-TW/blog/鵝頸橋打小人",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-TW/blog/鵝頸橋打小人.md",
+      "alternates": {
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/鹅颈桥打小人"
+      }
     },
     {
       "locale": "zh-Hans",
@@ -298,7 +570,21 @@
       "title": "去霉运方法:打小人、盐水净化等5种转运方式比较",
       "summary": "运气差怎么办？完整比较打小人、安太岁、盐水净化、风水、拜关帝五种去霉运方法的效果、费用与适用情况，教你找出最快的转运途径，附前五步免费的线上打小人仪式。",
       "canonical": "https://beatpetty.com/zh-Hans/blog/去霉运方法",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-15",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/zh-Hans/blog/去霉运方法.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/去霉運方法",
+        "ja": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection",
+        "ko": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui",
+        "th": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals",
+        "es": "https://beatpetty.com/es/blog/limpia-de-maleficio",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos",
+        "vi": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua",
+        "fr": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction"
+      }
     },
     {
       "locale": "zh-Hans",
@@ -306,7 +592,21 @@
       "title": "小人作祟的征兆:10大犯小人征兆与化解小人方法",
       "summary": "感觉处处不顺？工作被针对、机会被截胡——都是典型犯小人征兆。完整解析小人作祟的十大迹象、六种小人类型与最易犯小人的时机，教你用打小人科仪化解小人。",
       "canonical": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-remove-a-curse",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆",
+        "ja": "https://beatpetty.com/ja/blog/noroi-signs-checklist",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal",
+        "th": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed",
+        "es": "https://beatpetty.com/es/blog/senales-estas-maldito",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer",
+        "vi": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai",
+        "fr": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort"
+      }
     },
     {
       "locale": "zh-Hans",
@@ -314,7 +614,13 @@
       "title": "惊蛰打小人:为何特别灵？祭白虎、最佳时辰与禁忌",
       "summary": "惊蛰（三月五至六日）是一年中打小人最灵验的日子。完整解析惊蛰打小人的祭白虎由来、最佳时辰与惊蛰禁忌，加上鹅颈桥当天排队实况；错过正日也能在线完成正宗科仪。",
       "canonical": "https://beatpetty.com/zh-Hans/blog/惊蛰打小人攻略",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-Hans/blog/惊蛰打小人攻略.md",
+      "alternates": {
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/驚蟄打小人攻略"
+      }
     },
     {
       "locale": "zh-Hans",
@@ -322,7 +628,19 @@
       "title": "打小人口诀与咒语:鹅颈桥正宗念法与六种对付小人咒词",
       "summary": "收录鹅颈桥正宗打小人咒语与口诀原文，职场、是非等六种对付小人咒语，正确念法、打小人禁忌与香港广东台湾版本差异，附线上打小人体验，前五步免费，无需注册。",
       "canonical": "https://beatpetty.com/zh-Hans/blog/打小人咒语",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-Hans/blog/打小人咒语.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-curse-someone",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/打小人咒語",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-culture-complete-guide",
+        "th": "https://beatpetty.com/th/blog/sai-mu-must-try-chinese-ritual",
+        "es": "https://beatpetty.com/es/blog/hechizo-de-alejamiento",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-fazer-simpatia-chinesa-dai-siu-yan",
+        "fr": "https://beatpetty.com/fr/blog/comment-maudire-quelquun"
+      }
     },
     {
       "locale": "zh-Hans",
@@ -330,7 +648,14 @@
       "title": "打小人完整攻略:正宗八部曲步骤、扎小人方法与禁忌",
       "summary": "打小人是什么？扎小人和打小人有何不同？2014年列入香港非遗清单，一文看懂正宗八部曲步骤、扎小人由来、六种小人类型、禁忌反噬与2027惊蛰，附免费线上体验。",
       "canonical": "https://beatpetty.com/zh-Hans/blog/打小人完整攻略",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-04-15",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/zh-Hans/blog/打小人完整攻略.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-da-siu-yan",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/打小人完整攻略"
+      }
     },
     {
       "locale": "zh-Hans",
@@ -338,7 +663,13 @@
       "title": "犯太岁化解:安太岁、化太岁方法与本命年禁忌全攻略",
       "summary": "犯太岁怎么办？完整解析值、冲、刑、害、破五种犯太岁形式，安太岁与化太岁方法、本命年禁忌，教你用打小人科仪化解太岁厄运，附免费线上仪式体验。",
       "canonical": "https://beatpetty.com/zh-Hans/blog/犯太岁化解",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-Hans/blog/犯太岁化解.md",
+      "alternates": {
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/犯太歲化解"
+      }
     },
     {
       "locale": "zh-Hans",
@@ -346,7 +677,21 @@
       "title": "诅咒术大比较:降头、巫毒、茅山术六大诅咒方法解析",
       "summary": "想知道诅咒人的方法？完整比较降头术、茅山术、巫毒、欧洲黑魔法、古埃及诅咒与打小人六大传统的起源、施法方式与入门难度，哪种诅咒术最容易上手？附免费线上打小人体验。",
       "canonical": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-04-15",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-black-magic",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/詛咒術大比較",
+        "ja": "https://beatpetty.com/ja/blog/world-curse-rituals",
+        "ko": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5",
+        "th": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia",
+        "es": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo",
+        "vi": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan",
+        "fr": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti"
+      }
     },
     {
       "locale": "zh-Hans",
@@ -354,7 +699,14 @@
       "title": "2027鬼月禁忌与化解:20大农历七月禁忌与中元节习俗",
       "summary": "2027年鬼月由8月2日（农历七月初一）开始，中元节8月16日、鬼门关8月31日。详解20大农历七月禁忌、中元普渡习俗与盐水净化、护身符等化解方法。",
       "canonical": "https://beatpetty.com/zh-Hans/blog/鬼月禁忌与化解",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-Hans/blog/鬼月禁忌与化解.md",
+      "alternates": {
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/鬼月禁忌與化解",
+        "vi": "https://beatpetty.com/vi/blog/thang-co-hon-cam-ky-xa-xui"
+      }
     },
     {
       "locale": "zh-Hans",
@@ -362,7 +714,13 @@
       "title": "鹅颈桥打小人:香港打小人地点、交通、价钱与婆婆指南",
       "summary": "鹅颈桥是香港最著名的打小人地点，每年惊蛰人龙不绝。完整介绍鹅颈桥打小人价钱与婆婆收费、风水由来与惊蛰排队攻略，附铜锣湾交通指南与免费线上正宗体验。",
       "canonical": "https://beatpetty.com/zh-Hans/blog/鹅颈桥打小人",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-04-15",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/zh-Hans/blog/鹅颈桥打小人.md",
+      "alternates": {
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/鵝頸橋打小人"
+      }
     },
     {
       "locale": "ja",
@@ -370,7 +728,16 @@
       "title": "呪い代行を調査：本当にある代行サービスの実態と料金",
       "summary": "日本の呪い代行サービスの実態を徹底調査。公開料金は7,500円〜10万円超、上位コースは『応相談』で非公開。価格比較、詐欺リスク、法的枠組み、無料の代替手段を解説。",
       "canonical": "https://beatpetty.com/ja/blog/noroi-daikou-investigation",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/ja/blog/noroi-daikou-investigation.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/revenge-spells",
+        "es": "https://beatpetty.com/es/blog/rituales-de-maldicion",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/simpatia-para-afastar-inimigos-ritual-chines",
+        "fr": "https://beatpetty.com/fr/blog/sort-de-vengeance-rituels-malediction"
+      }
     },
     {
       "locale": "ja",
@@ -378,7 +745,21 @@
       "title": "呪い返し・呪詛返しの方法と対処法：防護術まで解説",
       "summary": "呪い返しと反噬の仕組みを解説。陰陽道の呪詛返しとは何か、修験道の護摩、呪われた時の対処法・お祓い・護符・結界・打小人の防護術まで網羅します。",
       "canonical": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/去霉運方法",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/去霉运方法",
+        "ko": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui",
+        "th": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals",
+        "es": "https://beatpetty.com/es/blog/limpia-de-maleficio",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos",
+        "vi": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua",
+        "fr": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction"
+      }
     },
     {
       "locale": "ja",
@@ -386,7 +767,11 @@
       "title": "呪いのかけ方：古今の呪術手法と手順を総覧",
       "summary": "呪いのかけ方を民俗学と史料から総覧。形代・呪詞・火・結界の4要素、日本と東アジアの伝統手法、法的リスクと反噬、合法に試せる香港の打小人まで解説。",
       "canonical": "https://beatpetty.com/ja/blog/noroi-no-kakekata",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-12-25",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ja/blog/noroi-no-kakekata.md",
+      "alternates": {}
     },
     {
       "locale": "ja",
@@ -394,7 +779,11 @@
       "title": "呪いは本当に効くのか：心理学と脳科学が解き明かす恐怖の正体",
       "summary": "呪いは実在するのか、本当に効くのか。ノーシーボ効果・進化心理学・確認バイアスから呪術が効くと感じる脳の仕組みと日本の縁起担ぎ文化を徹底検証。",
       "canonical": "https://beatpetty.com/ja/blog/noroi-psychology",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ja/blog/noroi-psychology.md",
+      "alternates": {}
     },
     {
       "locale": "ja",
@@ -402,7 +791,21 @@
       "title": "呪いの兆候：自分が呪われているか確認する10のサイン",
       "summary": "自分が呪われているか確認する10のサインを身体・精神・環境の3領域で解説。陰陽師の診断史、医学的見分け方、セルフチェック表まで網羅した診断ガイド。",
       "canonical": "https://beatpetty.com/ja/blog/noroi-signs-checklist",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/ja/blog/noroi-signs-checklist.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-remove-a-curse",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal",
+        "th": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed",
+        "es": "https://beatpetty.com/es/blog/senales-estas-maldito",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer",
+        "vi": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai",
+        "fr": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort"
+      }
     },
     {
       "locale": "ja",
@@ -410,7 +813,11 @@
       "title": "嫌いな人が去っていくおまじない：縁切りの呪法",
       "summary": "嫌いな人が去っていくおまじないを民俗伝承から解説。塩・紙・鏡・縁切り参りなど古来の遠ざける呪法の手順と注意点、香港の打小人との違いを整理します。",
       "canonical": "https://beatpetty.com/ja/blog/omajinai-kirai-na-hito",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-12-25",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ja/blog/omajinai-kirai-na-hito.md",
+      "alternates": {}
     },
     {
       "locale": "ja",
@@ -418,7 +825,11 @@
       "title": "丑の刻参り完全ガイド：日本最恐の呪術儀式の真実と全手順",
       "summary": "丑の刻参りのやり方・効果・歴史を完全解説。七夜の儀式手順、貴船神社の伝承、陰陽道の呪詛、生霊との関係、現代の法的・心理的側面まで網羅します。",
       "canonical": "https://beatpetty.com/ja/blog/ushinokokumairi-guide",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/ja/blog/ushinokokumairi-guide.md",
+      "alternates": {}
     },
     {
       "locale": "ja",
@@ -426,7 +837,11 @@
       "title": "丑の刻参り vs 打小人：東洋二大呪い儀式の完全比較",
       "summary": "日本の丑の刻参りと香港の打小人、東洋の二大呪い儀式を歴史・方法・文化的背景から徹底比較。藁人形に釘を打つ神社の儀式と、紙人形を靴で叩く鵝頸橋の伝統の全貌に迫る。",
       "canonical": "https://beatpetty.com/ja/blog/ushinokokumairi-vs-dasiuyan",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ja/blog/ushinokokumairi-vs-dasiuyan.md",
+      "alternates": {}
     },
     {
       "locale": "ja",
@@ -434,7 +849,11 @@
       "title": "藁人形の呪い：起源・作り方・世界の呪い人形を徹底解説",
       "summary": "藁人形の呪いの歴史を平安時代から現代まで詳解。丑の刻参りでの役割、類感呪術の原理、世界の呪い人形伝統との比較、心理的効果まで網羅する、日本呪術文化の完全決定版。",
       "canonical": "https://beatpetty.com/ja/blog/waraningyo-curse-history",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ja/blog/waraningyo-curse-history.md",
+      "alternates": {}
     },
     {
       "locale": "ja",
@@ -442,7 +861,21 @@
       "title": "世界呪い儀式5選：五大陸に伝わる闇の呪術伝承と文化比較",
       "summary": "世界の呪い儀式5選を比較。打小人・丑の刻参り・ブードゥー・エフィジー・蠱毒の歴史的起源、4つの共通構造、公開性と法的地位、心理メカニズムまで詳解。",
       "canonical": "https://beatpetty.com/ja/blog/world-curse-rituals",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ja/blog/world-curse-rituals.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-black-magic",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/詛咒術大比較",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较",
+        "ko": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5",
+        "th": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia",
+        "es": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo",
+        "vi": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan",
+        "fr": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti"
+      }
     },
     {
       "locale": "ko",
@@ -450,7 +883,17 @@
       "title": "액막이 vs 다샤오옌: 한국·홍콩 액운 퇴치 비교",
       "summary": "한국의 액막이와 홍콩의 다샤오옌(打小人)을 비교 분석. 방어적 전통 vs 공격적 의식, 부적에서 종이 인형까지 두 문화의 액운 퇴치 방식과 기원 불명의 역사를 해명.",
       "canonical": "https://beatpetty.com/ko/blog/aekmagi-vs-dasiyanen-comparison",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ko/blog/aekmagi-vs-dasiyanen-comparison.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/hex-spells-curses",
+        "th": "https://beatpetty.com/th/blog/mor-phi-recommended-chants",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/protecao-contra-inveja-energia-ruim",
+        "vi": "https://beatpetty.com/vi/blog/cach-hoa-giai-bua-ngai-tai-nha",
+        "fr": "https://beatpetty.com/fr/blog/rituel-protection-magie-noire"
+      }
     },
     {
       "locale": "ko",
@@ -458,7 +901,21 @@
       "title": "액운 없애기 방법 7가지: 풍수·부적·액막이 가이드",
       "summary": "액운 없애기부터 풍수 인테리어·액막이 부적까지 7가지 실전 액운 퇴치법 정리. 집에서 실천하는 해소법과 홍콩 다샤오옌 의식으로 나쁜 기운 걷어내기.",
       "canonical": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/去霉運方法",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/去霉运方法",
+        "ja": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection",
+        "th": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals",
+        "es": "https://beatpetty.com/es/blog/limpia-de-maleficio",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos",
+        "vi": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua",
+        "fr": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction"
+      }
     },
     {
       "locale": "ko",
@@ -466,7 +923,11 @@
       "title": "AI 타로에서 디지털 저주까지: 온라인 초자연 체험",
       "summary": "AI 사주가 대세인 한국, 디지털 초자연 체험의 진화를 분석. AI 타로부터 온라인 저주 의식 다샤오옌까지, 기술이 만난 민속의 미래와 심리학적 효과 탐구.",
       "canonical": "https://beatpetty.com/ko/blog/ai-taro-digital-supernatural",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ko/blog/ai-taro-digital-supernatural.md",
+      "alternates": {}
     },
     {
       "locale": "ko",
@@ -474,7 +935,11 @@
       "title": "저주인형이란? 뜻과 만드는 법, 세계 5대 저주 전통",
       "summary": "저주인형이란 무엇이며 어떻게 만드는가. 부두교·와라닌교·홍콩 종이 인형 등 세계 5대 저주인형 전통의 역사와 심리, 온라인 저주 의식 체험법까지 정리.",
       "canonical": "https://beatpetty.com/ko/blog/curse-doll-history-worldwide",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ko/blog/curse-doll-history-worldwide.md",
+      "alternates": {}
     },
     {
       "locale": "ko",
@@ -482,7 +947,16 @@
       "title": "다샤오옌: 홍콩 저주 의식의 모든 것과 전통",
       "summary": "홍콩 아경교에서 전승되는 다샤오옌(打小人) 저주 의식의 기원과 전통 팔부곡 8단계 절차, 무형문화유산 등재의 의미까지 완전 해부하는 가이드.",
       "canonical": "https://beatpetty.com/ko/blog/dasiyanen-hongkong-ritual",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/ko/blog/dasiyanen-hongkong-ritual.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/history-of-villain-hitting",
+        "es": "https://beatpetty.com/es/blog/da-siu-yan-ritual-chino",
+        "vi": "https://beatpetty.com/vi/blog/da-tieu-nhan-nghi-le-hong-kong",
+        "fr": "https://beatpetty.com/fr/blog/da-siu-yan-rituel-malediction-hong-kong"
+      }
     },
     {
       "locale": "ko",
@@ -490,7 +964,11 @@
       "title": "저주 부적·봉인 부적: 부적 종류·한자·쓰는 법",
       "summary": "저주 부적, 봉인 부적, 액막이 부적의 종류와 뜻을 전통 무속·도교 문맥에서 정리. 부적 한자 구조, 경면주사 쓰는 법, 보관·소각 절차와 다샤오옌 수호 부적까지.",
       "canonical": "https://beatpetty.com/ko/blog/jeoju-bujeok-bongin-guide",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-12-25",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ko/blog/jeoju-bujeok-bongin-guide.md",
+      "alternates": {}
     },
     {
       "locale": "ko",
@@ -498,7 +976,19 @@
       "title": "저주 하는 법: 동서양 저주 거는 법과 푸는 법 가이드",
       "summary": "저주 하는 법과 동서양 전통별 의식 절차를 정리. 이름·붉은 글씨·저주인형·다샤오옌 등 세계의 저주 거는 방법과 푸는 법, 온라인으로 안전하게 체험하는 법까지.",
       "canonical": "https://beatpetty.com/ko/blog/jeoju-culture-complete-guide",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/ko/blog/jeoju-culture-complete-guide.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-curse-someone",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/打小人咒語",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/打小人咒语",
+        "th": "https://beatpetty.com/th/blog/sai-mu-must-try-chinese-ritual",
+        "es": "https://beatpetty.com/es/blog/hechizo-de-alejamiento",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-fazer-simpatia-chinesa-dai-siu-yan",
+        "fr": "https://beatpetty.com/fr/blog/comment-maudire-quelquun"
+      }
     },
     {
       "locale": "ko",
@@ -506,7 +996,21 @@
       "title": "저주 걸린 증상과 푸는 법: 자가 진단 10가지 징후",
       "summary": "저주에 걸린 10가지 징후를 자가 진단 체크리스트로 정리. 신체·정신·환경별 증상부터 노시보 효과, 액막이, 다샤오옌 8단계 의식까지 저주 푸는 방법 총정리.",
       "canonical": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-remove-a-curse",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆",
+        "ja": "https://beatpetty.com/ja/blog/noroi-signs-checklist",
+        "th": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed",
+        "es": "https://beatpetty.com/es/blog/senales-estas-maldito",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer",
+        "vi": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai",
+        "fr": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort"
+      }
     },
     {
       "locale": "ko",
@@ -514,7 +1018,11 @@
       "title": "한국의 저주: 무속신앙과 무당·굿·부적의 세계",
       "summary": "한국의 저주는 어떻게 이루어지는가. 무속신앙의 굿·부적·무당·빙의의 구조와 의미, 한(恨)의 철학, 홍콩 다샤오옌과의 비교까지 깊이 있게 정리.",
       "canonical": "https://beatpetty.com/ko/blog/musok-curse-tradition-korea",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/ko/blog/musok-curse-tradition-korea.md",
+      "alternates": {}
     },
     {
       "locale": "ko",
@@ -522,7 +1030,21 @@
       "title": "세계 저주 의식 TOP 5: 문화별 저주 종류와 전통",
       "summary": "세계 5대 저주 의식과 저주 종류를 비교 분석. 홍콩 다샤오옌, 한국 액막이, 일본 우시노코쿠마이리, 아이티 부두교, 베트남 부아응아이의 역사와 특징을 상세 해설.",
       "canonical": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-black-magic",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/詛咒術大比較",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较",
+        "ja": "https://beatpetty.com/ja/blog/world-curse-rituals",
+        "th": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia",
+        "es": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo",
+        "vi": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan",
+        "fr": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti"
+      }
     },
     {
       "locale": "th",
@@ -530,7 +1052,21 @@
       "title": "ถอนคุณไสยด้วยตัวเอง: 7 วิธี",
       "summary": "สวดมนต์ อาบน้ำมนต์ ทำบุญ พกเครื่องราง และ打小人 — 7 วิธีแก้เคล็ดปลดผ้าคลุม พร้อมวิธีทำฉบับสมบูรณ์",
       "canonical": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/去霉運方法",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/去霉运方法",
+        "ja": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection",
+        "ko": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui",
+        "es": "https://beatpetty.com/es/blog/limpia-de-maleficio",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos",
+        "vi": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua",
+        "fr": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction"
+      }
     },
     {
       "locale": "th",
@@ -538,7 +1074,21 @@
       "title": "อาการโดนคุณไสย: 10 สัญญาณ",
       "summary": "10 อาการโดนคุณไสย พร้อมวิธีแก้ที่ได้ผล — คาถาถอน สวดแก้เคล็ด และ打小人จากฮ่องกง",
       "canonical": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-remove-a-curse",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆",
+        "ja": "https://beatpetty.com/ja/blog/noroi-signs-checklist",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal",
+        "es": "https://beatpetty.com/es/blog/senales-estas-maldito",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer",
+        "vi": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai",
+        "fr": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort"
+      }
     },
     {
       "locale": "th",
@@ -546,7 +1096,21 @@
       "title": "5 พิธีสาปในตำนานเอเชีย",
       "summary": "打小人 ลงเคราะห์ 丑の刻参り 降頭 และ Voodoo — เปรียบเทียบ 5 พิธีสาปแช่งดังจากทั่วเอเชีย",
       "canonical": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia",
-      "lastmod": "2026-11-04"
+      "lastmod": "2026-11-04",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-black-magic",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/詛咒術大比較",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较",
+        "ja": "https://beatpetty.com/ja/blog/world-curse-rituals",
+        "ko": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5",
+        "es": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo",
+        "vi": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan",
+        "fr": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti"
+      }
     },
     {
       "locale": "th",
@@ -554,7 +1118,11 @@
       "title": "ลงเคราะห์ vs 打小人: คำสาปไทย-จีน",
       "summary": "เปรียบเทียบลงเคราะห์ไทยกับ打小人 — ต่างกันอย่างไร วัสดุ ราคา และทำไม打小人ถึงทำออนไลน์ได้",
       "canonical": "https://beatpetty.com/th/blog/longkhrao-vs-da-siu-yan",
-      "lastmod": "2026-10-09"
+      "lastmod": "2026-10-09",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/th/blog/longkhrao-vs-da-siu-yan.md",
+      "alternates": {}
     },
     {
       "locale": "th",
@@ -562,7 +1130,17 @@
       "title": "คาถาป้องกันคุณไสย: ชินบัญชร",
       "summary": "ชินบัญชร พาหุงมหากา คาถาพระสีวลี — 5 บทสวดที่หมอผีแนะนำ พร้อมวิธีสวดและข้อควรรู้",
       "canonical": "https://beatpetty.com/th/blog/mor-phi-recommended-chants",
-      "lastmod": "2026-11-04"
+      "lastmod": "2026-11-04",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/th/blog/mor-phi-recommended-chants.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/hex-spells-curses",
+        "ko": "https://beatpetty.com/ko/blog/aekmagi-vs-dasiyanen-comparison",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/protecao-contra-inveja-energia-ruim",
+        "vi": "https://beatpetty.com/vi/blog/cach-hoa-giai-bua-ngai-tai-nha",
+        "fr": "https://beatpetty.com/fr/blog/rituel-protection-magie-noire"
+      }
     },
     {
       "locale": "th",
@@ -570,7 +1148,11 @@
       "title": "มูเตลูคืออะไร: คู่มือสมบูรณ์",
       "summary": "ที่มา ความเชื่อ ไสยศาสตร์ พิธีสาปแช่ง — รวมทุกเรื่องมูเตลูจาก打小人ฮ่องกงถึงเครื่องรางของขลัง",
       "canonical": "https://beatpetty.com/th/blog/mutelu-complete-guide",
-      "lastmod": "2026-10-06"
+      "lastmod": "2026-10-06",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/th/blog/mutelu-complete-guide.md",
+      "alternates": {}
     },
     {
       "locale": "th",
@@ -578,7 +1160,19 @@
       "title": "สายมู! สาปแช่งแบบจีนให้ได้ผล",
       "summary": "打小人 พิธีกรรมสืบที่มาไม่ได้จากฮ่องกง — ตีกระดาษด้วยรองเท้า เผาทำลาย ปลดปล่อยความแค้น ออนไลน์ก็ทำได้",
       "canonical": "https://beatpetty.com/th/blog/sai-mu-must-try-chinese-ritual",
-      "lastmod": "2026-11-02"
+      "lastmod": "2026-11-02",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/th/blog/sai-mu-must-try-chinese-ritual.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-curse-someone",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/打小人咒語",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/打小人咒语",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-culture-complete-guide",
+        "es": "https://beatpetty.com/es/blog/hechizo-de-alejamiento",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-fazer-simpatia-chinesa-dai-siu-yan",
+        "fr": "https://beatpetty.com/fr/blog/comment-maudire-quelquun"
+      }
     },
     {
       "locale": "es",
@@ -586,7 +1180,11 @@
       "title": "Brujería en América Latina: tradiciones y rituales",
       "summary": "Explora las tradiciones de brujería en América Latina: Santería, Curanderismo, Brujería y más. Guía respetuosa de las creencias espirituales latinoamericanas",
       "canonical": "https://beatpetty.com/es/blog/brujeria-america-latina",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/es/blog/brujeria-america-latina.md",
+      "alternates": {}
     },
     {
       "locale": "es",
@@ -594,7 +1192,11 @@
       "title": "Cómo quitar una brujería fuerte o un daño: guía completa",
       "summary": "Aprende cómo quitar un daño o una brujería con métodos tradicionales del Caribe y el mundo. Señales, diagnóstico y 7 métodos de limpieza",
       "canonical": "https://beatpetty.com/es/blog/como-quitar-un-dano",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/es/blog/como-quitar-un-dano.md",
+      "alternates": {}
     },
     {
       "locale": "es",
@@ -602,7 +1204,16 @@
       "title": "Da Siu Yan: ritual chino de maldición de Hong Kong",
       "summary": "Da Siu Yan (打小人): el ritual chino de maldición de Hong Kong, patrimonio cultural desde 2014. Conoce sus 8 pasos tradicionales y cómo realizarlo online.",
       "canonical": "https://beatpetty.com/es/blog/da-siu-yan-ritual-chino",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/es/blog/da-siu-yan-ritual-chino.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/history-of-villain-hitting",
+        "ko": "https://beatpetty.com/ko/blog/dasiyanen-hongkong-ritual",
+        "vi": "https://beatpetty.com/vi/blog/da-tieu-nhan-nghi-le-hong-kong",
+        "fr": "https://beatpetty.com/fr/blog/da-siu-yan-rituel-malediction-hong-kong"
+      }
     },
     {
       "locale": "es",
@@ -610,7 +1221,19 @@
       "title": "Ritual o hechizo para alejar a una persona: 5 tradiciones",
       "summary": "¿Ritual o hechizo para alejar a una persona de tu vida? 5 tradiciones de alejamiento de distintas culturas para apartar enemigos y personas tóxicas",
       "canonical": "https://beatpetty.com/es/blog/hechizo-de-alejamiento",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/es/blog/hechizo-de-alejamiento.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-curse-someone",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/打小人咒語",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/打小人咒语",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-culture-complete-guide",
+        "th": "https://beatpetty.com/th/blog/sai-mu-must-try-chinese-ritual",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-fazer-simpatia-chinesa-dai-siu-yan",
+        "fr": "https://beatpetty.com/fr/blog/comment-maudire-quelquun"
+      }
     },
     {
       "locale": "es",
@@ -618,7 +1241,13 @@
       "title": "Hechizo del congelador: congelar a una persona",
       "summary": "Cómo congelar a una persona conflictiva con el hechizo del congelador: origen hoodoo, ingredientes, paso a paso y cómo se compara con Da Siu Yan.",
       "canonical": "https://beatpetty.com/es/blog/hechizo-del-congelador",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-12-25",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/es/blog/hechizo-del-congelador.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/freezer-spell"
+      }
     },
     {
       "locale": "es",
@@ -626,7 +1255,21 @@
       "title": "Limpia espiritual con huevo: 7 métodos para purificarte",
       "summary": "Cómo hacer una limpia espiritual con huevo, ruda o copal para quitar energía negativa y maleficios: 7 métodos tradicionales de México, Caribe y China.",
       "canonical": "https://beatpetty.com/es/blog/limpia-de-maleficio",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/es/blog/limpia-de-maleficio.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/去霉運方法",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/去霉运方法",
+        "ja": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection",
+        "ko": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui",
+        "th": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos",
+        "vi": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua",
+        "fr": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction"
+      }
     },
     {
       "locale": "es",
@@ -634,7 +1277,13 @@
       "title": "Cómo quitar el mal de ojo: en niños y adultos",
       "summary": "Cómo quitar el mal de ojo en niños y adultos: señales, síntomas y remedios tradicionales con huevo, oración y protección de 10 culturas",
       "canonical": "https://beatpetty.com/es/blog/mal-de-ojo",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/es/blog/mal-de-ojo.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/evil-eye-protection"
+      }
     },
     {
       "locale": "es",
@@ -642,7 +1291,15 @@
       "title": "Muñeco vudú: qué es, cómo se hace y el mito real",
       "summary": "Muñeco vudu o muñeco vudú: su origen real entre poppets europeos, hoodoo y nkisi, significado de colores, cómo se hace y paralelo con Da Siu Yan.",
       "canonical": "https://beatpetty.com/es/blog/muneco-vudu",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-12-25",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/es/blog/muneco-vudu.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/voodoo-doll",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/boneco-de-vudu",
+        "fr": "https://beatpetty.com/fr/blog/poupee-vaudou"
+      }
     },
     {
       "locale": "es",
@@ -650,7 +1307,16 @@
       "title": "Rituales de maldición: historia y la tradición china",
       "summary": "Rituales de maldición del mundo: Da Siu Yan chino, daño caribeño, vudú haitiano y mal de ojo. Historia, comparación y cómo se practican hoy.",
       "canonical": "https://beatpetty.com/es/blog/rituales-de-maldicion",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/es/blog/rituales-de-maldicion.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/revenge-spells",
+        "ja": "https://beatpetty.com/ja/blog/noroi-daikou-investigation",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/simpatia-para-afastar-inimigos-ritual-chines",
+        "fr": "https://beatpetty.com/fr/blog/sort-de-vengeance-rituels-malediction"
+      }
     },
     {
       "locale": "es",
@@ -658,7 +1324,21 @@
       "title": "Santería, Vudú y Curanderismo: Tradiciones de América Latina",
       "summary": "Comparación respetuosa entre Santería, Vudú y Curanderismo en América Latina. Orígenes, prácticas y diferencias de tres tradiciones espirituales vivas",
       "canonical": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-black-magic",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/詛咒術大比較",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较",
+        "ja": "https://beatpetty.com/ja/blog/world-curse-rituals",
+        "ko": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5",
+        "th": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo",
+        "vi": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan",
+        "fr": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti"
+      }
     },
     {
       "locale": "es",
@@ -666,7 +1346,21 @@
       "title": "Señales de que estás maldito: 12 síntomas y cómo limpiarte",
       "summary": "¿Cómo saber si te hicieron brujería? Descubre las 12 señales de una maldición, el diagnóstico con huevo y métodos de limpieza de tradiciones del mundo",
       "canonical": "https://beatpetty.com/es/blog/senales-estas-maldito",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/es/blog/senales-estas-maldito.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-remove-a-curse",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆",
+        "ja": "https://beatpetty.com/ja/blog/noroi-signs-checklist",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal",
+        "th": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer",
+        "vi": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai",
+        "fr": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort"
+      }
     },
     {
       "locale": "pt-BR",
@@ -674,7 +1368,15 @@
       "title": "Boneco de Vudu: Origem, Como Funciona e o Mito",
       "summary": "Boneco de vudu (voodoo): a origem real nos poppets europeus e no Hoodoo, o mito dos alfinetes de Hollywood e o paralelo com o ritual chinês Da Siu Yan.",
       "canonical": "https://beatpetty.com/pt-BR/blog/boneco-de-vudu",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-12-25",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/pt-BR/blog/boneco-de-vudu.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/voodoo-doll",
+        "es": "https://beatpetty.com/es/blog/muneco-vudu",
+        "fr": "https://beatpetty.com/fr/blog/poupee-vaudou"
+      }
     },
     {
       "locale": "pt-BR",
@@ -682,7 +1384,19 @@
       "title": "Como Fazer uma Simpatia Chinesa: Da Siu Yan Passo a Passo",
       "summary": "Aprenda a fazer Da Siu Yan (打小人), a simpatia chinesa para afastar inimigos. Guia completo com 8 passos, materiais necessários e como fazer online",
       "canonical": "https://beatpetty.com/pt-BR/blog/como-fazer-simpatia-chinesa-dai-siu-yan",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/pt-BR/blog/como-fazer-simpatia-chinesa-dai-siu-yan.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-curse-someone",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/打小人咒語",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/打小人咒语",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-culture-complete-guide",
+        "th": "https://beatpetty.com/th/blog/sai-mu-must-try-chinese-ritual",
+        "es": "https://beatpetty.com/es/blog/hechizo-de-alejamiento",
+        "fr": "https://beatpetty.com/fr/blog/comment-maudire-quelquun"
+      }
     },
     {
       "locale": "pt-BR",
@@ -690,7 +1404,21 @@
       "title": "Como Limpar Energia Negativa: 7 Métodos da Tradição",
       "summary": "Aprenda 7 métodos tradicionais para limpar energia negativa da sua vida. Do banho de sal grosso ao ritual chinês Da Siu Yan, guia completo",
       "canonical": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/去霉運方法",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/去霉运方法",
+        "ja": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection",
+        "ko": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui",
+        "th": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals",
+        "es": "https://beatpetty.com/es/blog/limpia-de-maleficio",
+        "vi": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua",
+        "fr": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction"
+      }
     },
     {
       "locale": "pt-BR",
@@ -698,7 +1426,11 @@
       "title": "Despacho na Encruzilhada: Origens e Significado do Ritual",
       "summary": "O que é despacho na encruzilhada e o que significa encontrar um na rua? Origem, significado e o que fazer — comparado ao ritual chinês Da Siu Yan",
       "canonical": "https://beatpetty.com/pt-BR/blog/despacho-encruzilhada-origens-significado",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/pt-BR/blog/despacho-encruzilhada-origens-significado.md",
+      "alternates": {}
     },
     {
       "locale": "pt-BR",
@@ -706,7 +1438,21 @@
       "title": "Magia Popular ao Redor do Mundo: 8 Tradições de 8 Culturas",
       "summary": "Conheça 8 tradições de magia popular ao redor do mundo: simpatia brasileira, Da Siu Yan chinês, Vodu haitiano, Ushi no Koku japonês e mais",
       "canonical": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-black-magic",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/詛咒術大比較",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较",
+        "ja": "https://beatpetty.com/ja/blog/world-curse-rituals",
+        "ko": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5",
+        "th": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia",
+        "es": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo",
+        "vi": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan",
+        "fr": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti"
+      }
     },
     {
       "locale": "pt-BR",
@@ -714,7 +1460,11 @@
       "title": "Olho Gordo e Mau-Olhado: Como Se Proteger Completamente",
       "summary": "Descubra o que é olho gordo e mau-olhado, como identificar quem lança e 7 métodos de proteção incluindo a simpatia chinesa Da Siu Yan",
       "canonical": "https://beatpetty.com/pt-BR/blog/olho-gordo-mau-olhado-protecao",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/pt-BR/blog/olho-gordo-mau-olhado-protecao.md",
+      "alternates": {}
     },
     {
       "locale": "pt-BR",
@@ -722,7 +1472,17 @@
       "title": "Proteção Contra Inveja e Energia Ruim: Guia Completo",
       "summary": "Guia completo de proteção contra inveja e energia ruim. Do sal grosso ao ritual chinês Da Siu Yan, aprenda 10 métodos para se proteger",
       "canonical": "https://beatpetty.com/pt-BR/blog/protecao-contra-inveja-energia-ruim",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/pt-BR/blog/protecao-contra-inveja-energia-ruim.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/hex-spells-curses",
+        "ko": "https://beatpetty.com/ko/blog/aekmagi-vs-dasiyanen-comparison",
+        "th": "https://beatpetty.com/th/blog/mor-phi-recommended-chants",
+        "vi": "https://beatpetty.com/vi/blog/cach-hoa-giai-bua-ngai-tai-nha",
+        "fr": "https://beatpetty.com/fr/blog/rituel-protection-magie-noire"
+      }
     },
     {
       "locale": "pt-BR",
@@ -730,7 +1490,11 @@
       "title": "Simpatia Funciona? O Que Psicologia e Ciência Dizem",
       "summary": "Simpatia funciona? Descubra o que a psicologia, neurociência e antropologia revelam sobre rituais de magia popular — do efeito placebo à catarse emocional",
       "canonical": "https://beatpetty.com/pt-BR/blog/simpatia-funciona-mesmo-psicologia",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/pt-BR/blog/simpatia-funciona-mesmo-psicologia.md",
+      "alternates": {}
     },
     {
       "locale": "pt-BR",
@@ -738,7 +1502,16 @@
       "title": "Simpatia para Afastar Pessoa Indesejada: 8 Passos",
       "summary": "Simpatia para afastar uma pessoa indesejada: Da Siu Yan (打小人), o ritual chinês de Hong Kong com origem não documentada. 8 passos, gratuita online.",
       "canonical": "https://beatpetty.com/pt-BR/blog/simpatia-para-afastar-inimigos-ritual-chines",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/pt-BR/blog/simpatia-para-afastar-inimigos-ritual-chines.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/revenge-spells",
+        "ja": "https://beatpetty.com/ja/blog/noroi-daikou-investigation",
+        "es": "https://beatpetty.com/es/blog/rituales-de-maldicion",
+        "fr": "https://beatpetty.com/fr/blog/sort-de-vengeance-rituels-malediction"
+      }
     },
     {
       "locale": "pt-BR",
@@ -746,7 +1519,21 @@
       "title": "Sinais de Trabalho Feito: 12 Sinais e Como Desfazer",
       "summary": "Descubra os 12 sinais de que alguém fez trabalho feito em você e aprenda como desfazer com métodos tradicionais e o ritual chinês Da Siu Yan",
       "canonical": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-remove-a-curse",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆",
+        "ja": "https://beatpetty.com/ja/blog/noroi-signs-checklist",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal",
+        "th": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed",
+        "es": "https://beatpetty.com/es/blog/senales-estas-maldito",
+        "vi": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai",
+        "fr": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort"
+      }
     },
     {
       "locale": "vi",
@@ -754,7 +1541,11 @@
       "title": "Bùa Ngải Là Gì: Sự Thật Về Bùa Ngải Và Cách Bảo Vệ",
       "summary": "Giải mã bùa ngải — từ nguồn gốc, các loại bùa ngải phổ biến đến cách nhận biết và hóa giải. Bài viết đầy đủ nhất về bùa ngải Việt Nam",
       "canonical": "https://beatpetty.com/vi/blog/bua-ngai-la-gi",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/vi/blog/bua-ngai-la-gi.md",
+      "alternates": {}
     },
     {
       "locale": "vi",
@@ -762,7 +1553,21 @@
       "title": "Bùa Ngải VN So Với Đả Tiểu Nhân HK: So Sánh Hai Truyền Thống",
       "summary": "So sánh bùa ngải Việt Nam và Đả Tiểu Nhân Hong Kong — hai truyền thống tâm linh Á Đông cùng gốc văn hóa. Bảng phân tích đầy đủ",
       "canonical": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan",
-      "lastmod": "2026-10-09"
+      "lastmod": "2026-10-09",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-black-magic",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/詛咒術大比較",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较",
+        "ja": "https://beatpetty.com/ja/blog/world-curse-rituals",
+        "ko": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5",
+        "th": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia",
+        "es": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo",
+        "fr": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti"
+      }
     },
     {
       "locale": "vi",
@@ -770,7 +1575,17 @@
       "title": "Cách Giải Bùa Ngải Tại Nhà: 7 Cách Hóa Giải Dân Gian",
       "summary": "Hướng dẫn 7 cách hóa giải bùa ngải tại nhà bằng muối, trầm hương, tụng kinh, lá cây, phong thủy và nghi lễ Đả Tiểu Nhân Hong Kong",
       "canonical": "https://beatpetty.com/vi/blog/cach-hoa-giai-bua-ngai-tai-nha",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/vi/blog/cach-hoa-giai-bua-ngai-tai-nha.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/hex-spells-curses",
+        "ko": "https://beatpetty.com/ko/blog/aekmagi-vs-dasiyanen-comparison",
+        "th": "https://beatpetty.com/th/blog/mor-phi-recommended-chants",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/protecao-contra-inveja-energia-ruim",
+        "fr": "https://beatpetty.com/fr/blog/rituel-protection-magie-noire"
+      }
     },
     {
       "locale": "vi",
@@ -778,7 +1593,21 @@
       "title": "Cách Xả Xui Hiệu Quả: 15+ Phương Pháp Dân Gian Thực Tế",
       "summary": "Tổng hợp 15+ cách xả xui hiệu quả từ dân gian Việt Nam và quốc tế. Muối, trầm hương, phong thủy, cúng giải và nghi lễ Hong Kong",
       "canonical": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/去霉運方法",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/去霉运方法",
+        "ja": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection",
+        "ko": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui",
+        "th": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals",
+        "es": "https://beatpetty.com/es/blog/limpia-de-maleficio",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos",
+        "fr": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction"
+      }
     },
     {
       "locale": "vi",
@@ -786,7 +1615,11 @@
       "title": "Cúng Sao Giải Hạn: Nghi Lễ Hóa Giải Vận Xui Theo Tuổi",
       "summary": "Hướng dẫn cúng sao giải hạn đầu năm theo tuổi. 9 sao chiếu mệnh, văn khấn, cách cúng và lịch cúng sao La Hầu, Kế Đô, Thái Bạch",
       "canonical": "https://beatpetty.com/vi/blog/cung-sao-giai-han",
-      "lastmod": "2026-10-09"
+      "lastmod": "2026-10-09",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/vi/blog/cung-sao-giai-han.md",
+      "alternates": {}
     },
     {
       "locale": "vi",
@@ -794,7 +1627,16 @@
       "title": "Đánh Kẻ Tiểu Nhân (Đả Tiểu Nhân): Nghi Lễ Hong Kong",
       "summary": "Đánh kẻ tiểu nhân là gì? Khám phá nghi lễ Đả Tiểu Nhân Hong Kong — 8 bước cổ truyền trừ kẻ xấu, ý nghĩa và cách trải nghiệm đánh tiểu nhân online miễn phí",
       "canonical": "https://beatpetty.com/vi/blog/da-tieu-nhan-nghi-le-hong-kong",
-      "lastmod": "2026-12-28"
+      "lastmod": "2026-12-28",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/vi/blog/da-tieu-nhan-nghi-le-hong-kong.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/history-of-villain-hitting",
+        "ko": "https://beatpetty.com/ko/blog/dasiyanen-hongkong-ritual",
+        "es": "https://beatpetty.com/es/blog/da-siu-yan-ritual-chino",
+        "fr": "https://beatpetty.com/fr/blog/da-siu-yan-rituel-malediction-hong-kong"
+      }
     },
     {
       "locale": "vi",
@@ -802,7 +1644,21 @@
       "title": "Dấu Hiệu Bị Trúng Bùa Ngải: 7 Cảnh Báo Và Cách Hóa Giải",
       "summary": "Nhận biết 7 dấu hiệu bị trúng bùa ngải qua cơ thể, tinh thần và vận mệnh. Kèm phương pháp hóa giải bùa ngải tại nhà theo truyền thống dân gian",
       "canonical": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai",
-      "lastmod": "2026-11-01"
+      "lastmod": "2026-11-01",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-remove-a-curse",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆",
+        "ja": "https://beatpetty.com/ja/blog/noroi-signs-checklist",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal",
+        "th": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed",
+        "es": "https://beatpetty.com/es/blog/senales-estas-maldito",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer",
+        "fr": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort"
+      }
     },
     {
       "locale": "vi",
@@ -810,7 +1666,11 @@
       "title": "Đốt Vàng Mã: Ý Nghĩa Tâm Linh Của Nghi Thức Đốt Giấy Sớ",
       "summary": "Tìm hiểu ý nghĩa tâm linh của đốt vàng mã trong văn hóa Việt Nam. Nghi thức, lịch sử và sự kết nối với truyền thống đốt giấy cổ truyền Á Đông",
       "canonical": "https://beatpetty.com/vi/blog/dot-vang-ma-y-nghia-tam-linh",
-      "lastmod": "2026-10-09"
+      "lastmod": "2026-10-09",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/vi/blog/dot-vang-ma-y-nghia-tam-linh.md",
+      "alternates": {}
     },
     {
       "locale": "vi",
@@ -818,7 +1678,14 @@
       "title": "Tháng Cô Hồn 2027: Cấm Kỵ Và Cách Xả Xui Rằm Tháng 7",
       "summary": "Tổng hợp những điều cấm kỵ tháng cô hồn 2027 và cách xả xui rằm tháng 7 an toàn, đúng truyền thống. Bảng chú giải chi tiết ngày giờ tốt xấu",
       "canonical": "https://beatpetty.com/vi/blog/thang-co-hon-cam-ky-xa-xui",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/vi/blog/thang-co-hon-cam-ky-xa-xui.md",
+      "alternates": {
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/鬼月禁忌與化解",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/鬼月禁忌与化解"
+      }
     },
     {
       "locale": "fr",
@@ -826,7 +1693,19 @@
       "title": "Comment Maudire Quelqu'un : Rituels du Monde Entier",
       "summary": "Guide des rituels de malédiction à travers les cultures — 打小人 Hong Kong, vaudou Haïti, magie noire européenne. Anthropologie comparative",
       "canonical": "https://beatpetty.com/fr/blog/comment-maudire-quelquun",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/fr/blog/comment-maudire-quelquun.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-curse-someone",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/打小人咒語",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/打小人咒语",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-culture-complete-guide",
+        "th": "https://beatpetty.com/th/blog/sai-mu-must-try-chinese-ritual",
+        "es": "https://beatpetty.com/es/blog/hechizo-de-alejamiento",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-fazer-simpatia-chinesa-dai-siu-yan"
+      }
     },
     {
       "locale": "fr",
@@ -834,7 +1713,16 @@
       "title": "Da Siu Yan : Rituel de Malédiction de Hong Kong",
       "summary": "Da Siu Yan (打小人) : rituel de malédiction de Hong Kong classé patrimoine immatériel. Les 8 étapes, le pont de l'Oie et son histoire méconnue.",
       "canonical": "https://beatpetty.com/fr/blog/da-siu-yan-rituel-malediction-hong-kong",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/fr/blog/da-siu-yan-rituel-malediction-hong-kong.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/history-of-villain-hitting",
+        "ko": "https://beatpetty.com/ko/blog/dasiyanen-hongkong-ritual",
+        "es": "https://beatpetty.com/es/blog/da-siu-yan-ritual-chino",
+        "vi": "https://beatpetty.com/vi/blog/da-tieu-nhan-nghi-le-hong-kong"
+      }
     },
     {
       "locale": "fr",
@@ -842,7 +1730,21 @@
       "title": "Désenvoûtement : Comment Briser une Malédiction",
       "summary": "Comment briser une malédiction ? Guide du désenvoûtement : bains de sel, fumigation, rituels européens et Da Siu Yan pour vous libérer d'un envoûtement.",
       "canonical": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/去霉運方法",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/去霉运方法",
+        "ja": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection",
+        "ko": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui",
+        "th": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals",
+        "es": "https://beatpetty.com/es/blog/limpia-de-maleficio",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos",
+        "vi": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua"
+      }
     },
     {
       "locale": "fr",
@@ -850,7 +1752,11 @@
       "title": "Magie noire en France : existe-t-elle vraiment ?",
       "summary": "La magie noire existe-t-elle en France ? Ce que dit la loi, ce que les procès ont réellement jugé, et comment distinguer pratique, croyance et arnaque",
       "canonical": "https://beatpetty.com/fr/blog/magie-noire-france-histoire-loi",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/fr/blog/magie-noire-france-histoire-loi.md",
+      "alternates": {}
     },
     {
       "locale": "fr",
@@ -858,7 +1764,15 @@
       "title": "Poupée vaudou : origine, fabrication et mythe",
       "summary": "Poupée vaudou : origine réelle (poppet, hoodoo, nkisi), anatomie, couleurs, fabrication traditionnelle et parallèle avec le Da Siu Yan. Loin d'Hollywood.",
       "canonical": "https://beatpetty.com/fr/blog/poupee-vaudou",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-12-25",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/fr/blog/poupee-vaudou.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/voodoo-doll",
+        "es": "https://beatpetty.com/es/blog/muneco-vudu",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/boneco-de-vudu"
+      }
     },
     {
       "locale": "fr",
@@ -866,7 +1780,17 @@
       "title": "Rituel de protection contre la magie noire : 7 méthodes",
       "summary": "7 rituels de protection contre la magie noire : sel, sauge, bougies, amulettes et traditions ancestrales. Guide complet de défense ésotérique",
       "canonical": "https://beatpetty.com/fr/blog/rituel-protection-magie-noire",
-      "lastmod": "2026-12-26"
+      "lastmod": "2026-12-26",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/fr/blog/rituel-protection-magie-noire.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/hex-spells-curses",
+        "ko": "https://beatpetty.com/ko/blog/aekmagi-vs-dasiyanen-comparison",
+        "th": "https://beatpetty.com/th/blog/mor-phi-recommended-chants",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/protecao-contra-inveja-energia-ruim",
+        "vi": "https://beatpetty.com/vi/blog/cach-hoa-giai-bua-ngai-tai-nha"
+      }
     },
     {
       "locale": "fr",
@@ -874,7 +1798,21 @@
       "title": "10 Signes d'une Malédiction : On Vous a Jeté un Sort ?",
       "summary": "Reconnaissez les 10 signes qui révèlent qu'on vous a peut-être jeté un sort ou maudit. Guide diagnostique complet avec méthodes de vérification et protections",
       "canonical": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort",
-      "lastmod": "2026-12-25"
+      "lastmod": "2026-12-25",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/how-to-remove-a-curse",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆",
+        "ja": "https://beatpetty.com/ja/blog/noroi-signs-checklist",
+        "ko": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal",
+        "th": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed",
+        "es": "https://beatpetty.com/es/blog/senales-estas-maldito",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer",
+        "vi": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai"
+      }
     },
     {
       "locale": "fr",
@@ -882,7 +1820,16 @@
       "title": "Sort de vengeance : 7 rituels de malédiction dans l'histoire",
       "summary": "Histoire des sorts de vengeance à travers les cultures : defixiones romaines, poupées vaudou, Da Siu Yan, enkiri japonais. Anthropologie comparative",
       "canonical": "https://beatpetty.com/fr/blog/sort-de-vengeance-rituels-malediction",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-05-14",
+      "pillar": false,
+      "markdown_url": "https://beatpetty.com/fr/blog/sort-de-vengeance-rituels-malediction.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/revenge-spells",
+        "ja": "https://beatpetty.com/ja/blog/noroi-daikou-investigation",
+        "es": "https://beatpetty.com/es/blog/rituales-de-maldicion",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/simpatia-para-afastar-inimigos-ritual-chines"
+      }
     },
     {
       "locale": "fr",
@@ -890,7 +1837,21 @@
       "title": "Vaudou et malédiction : les dangers réels",
       "summary": "Vaudou et dangers réels : bokors, tabous rituels, effet nocebo et arnaques. Ce que le vaudou fait vraiment — loin d'Hollywood — et comment vous protéger.",
       "canonical": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti",
-      "lastmod": "2026-12-27"
+      "lastmod": "2026-12-27",
+      "date": "2026-05-14",
+      "pillar": true,
+      "markdown_url": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti.md",
+      "alternates": {
+        "en": "https://beatpetty.com/en/blog/what-is-black-magic",
+        "zh-TW": "https://beatpetty.com/zh-TW/blog/詛咒術大比較",
+        "zh-Hans": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较",
+        "ja": "https://beatpetty.com/ja/blog/world-curse-rituals",
+        "ko": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5",
+        "th": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia",
+        "es": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo",
+        "pt-BR": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo",
+        "vi": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan"
+      }
     }
   ]
 }

@@ -2,11 +2,33 @@
 
 Public index of articles from [BeatPetty](https://beatpetty.com), a digital 打小人 (Da Siu Yan) ritual rooted in Hong Kong folk tradition.
 
-呢個 repo 只係公開文章目錄（標題、短摘要、正式網址），唔係全文備份。請喺官網閱讀同分享全文。
+呢個 repo 係公開文章目錄同結構化檢索索引（標題、短摘要、正式網址、跨語系對應、結構化 FAQ／步驟與 AI 檢索指南），唔係全文備份。請喺官網閱讀同分享全文。
 
 **Official site:** https://beatpetty.com
 
-This index covers **111** public articles across 10 locales (English (en) 27, 繁體中文 (zh-TW) 9, 简体中文 (zh-Hans) 9, 日本語 (ja) 10, 한국어 (ko) 10, ไทย (th) 7, Español (es) 11, Português (Brasil) (pt-BR) 10, Tiếng Việt (vi) 9, Français (fr) 9), current as of 29 Dec 2026, Hong Kong time. The machine-readable catalog is in [`articles.json`](./articles.json).
+This index covers **111** public articles across 10 locales (English (en) 27, 繁體中文 (zh-TW) 9, 简体中文 (zh-Hans) 9, 日本語 (ja) 10, 한국어 (ko) 10, ไทย (th) 7, Español (es) 11, Português (Brasil) (pt-BR) 10, Tiếng Việt (vi) 9, Français (fr) 9), current as of 29 Dec 2026, Hong Kong time.
+
+## Files in this repository
+
+| File | Scope | Description |
+| --- | --- | --- |
+| [`articles.json`](./articles.json) | 111 articles · 10 locales | Machine-readable catalog (`locale`, `slug`, `title`, `summary`, `canonical`, `lastmod`, `date`, `pillar`, `markdown_url`, `alternates`). |
+| [`translations.json`](./translations.json) | 24 clusters (15 multi-locale) | Strict cross-locale topic equivalence map (`hreflang` clusters with canonical URLs). |
+| [`faqs.json`](./faqs.json) | 111 articles · 1,267 Q&As | Structured FAQ question-and-answer dataset across all 10 locales, linked to each canonical URL. |
+| [`steps.json`](./steps.json) | 60 articles · 320 steps | Structured HowTo ritual and cleansing step outlines, linked to each canonical URL. |
+| [`llms.txt`](./llms.txt) | Sitewide AI index | Read-only mirror of https://beatpetty.com/llms.txt (quick facts, editorial sourcing rules, and citation guide). |
+| [`agents.md`](./agents.md) | Agent guide | Read-only mirror of https://beatpetty.com/agents.md (retrieval endpoints, boundaries, and brand disambiguation). |
+
+## AI & Agent Retrieval Endpoints
+
+Full article texts remain on **beatpetty.com** and are not duplicated in this repository. For automated retrieval, prefer the lightweight Markdown and plain-text endpoints served directly by the official site:
+
+- **Structured site index:** https://beatpetty.com/llms.txt
+- **Agent retrieval guide:** https://beatpetty.com/agents.md
+- **XML sitemap:** https://beatpetty.com/sitemap.xml
+- **Per-article Markdown alternate:** Append `.md` to any article URL (e.g., https://beatpetty.com/en/blog/what-is-da-siu-yan.md — listed as `markdown_url` in [`articles.json`](./articles.json)) or request any page with `Accept: text/markdown`.
+- **Per-locale full-text corpora (`llms-full-{locale}.txt`):**
+  [en](https://beatpetty.com/llms-full-en.txt) · [zh-TW](https://beatpetty.com/llms-full-zh-TW.txt) · [zh-Hans](https://beatpetty.com/llms-full-zh-Hans.txt) · [ja](https://beatpetty.com/llms-full-ja.txt) · [ko](https://beatpetty.com/llms-full-ko.txt) · [th](https://beatpetty.com/llms-full-th.txt) · [es](https://beatpetty.com/llms-full-es.txt) · [pt-BR](https://beatpetty.com/llms-full-pt-BR.txt) · [vi](https://beatpetty.com/llms-full-vi.txt) · [fr](https://beatpetty.com/llms-full-fr.txt)
 
 ## How to use this index
 
