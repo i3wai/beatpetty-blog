@@ -1,0 +1,461 @@
+{
+  "site": "https://beatpetty.com",
+  "generated": "2026-12-29",
+  "timezone": "Asia/Hong_Kong",
+  "cluster_count": 24,
+  "multi_locale_cluster_count": 15,
+  "clusters": [
+    {
+      "id": "da-siu-yan-intro",
+      "locales": {
+        "en": {
+          "slug": "what-is-da-siu-yan",
+          "canonical": "https://beatpetty.com/en/blog/what-is-da-siu-yan"
+        },
+        "zh-TW": {
+          "slug": "打小人完整攻略",
+          "canonical": "https://beatpetty.com/zh-TW/blog/打小人完整攻略"
+        },
+        "zh-Hans": {
+          "slug": "打小人完整攻略",
+          "canonical": "https://beatpetty.com/zh-Hans/blog/打小人完整攻略"
+        }
+      }
+    },
+    {
+      "id": "da-siu-yan-history",
+      "locales": {
+        "en": {
+          "slug": "history-of-villain-hitting",
+          "canonical": "https://beatpetty.com/en/blog/history-of-villain-hitting"
+        },
+        "ko": {
+          "slug": "dasiyanen-hongkong-ritual",
+          "canonical": "https://beatpetty.com/ko/blog/dasiyanen-hongkong-ritual"
+        },
+        "es": {
+          "slug": "da-siu-yan-ritual-chino",
+          "canonical": "https://beatpetty.com/es/blog/da-siu-yan-ritual-chino"
+        },
+        "vi": {
+          "slug": "da-tieu-nhan-nghi-le-hong-kong",
+          "canonical": "https://beatpetty.com/vi/blog/da-tieu-nhan-nghi-le-hong-kong"
+        },
+        "fr": {
+          "slug": "da-siu-yan-rituel-malediction-hong-kong",
+          "canonical": "https://beatpetty.com/fr/blog/da-siu-yan-rituel-malediction-hong-kong"
+        }
+      }
+    },
+    {
+      "id": "curse-methods",
+      "locales": {
+        "en": {
+          "slug": "how-to-curse-someone",
+          "canonical": "https://beatpetty.com/en/blog/how-to-curse-someone"
+        },
+        "zh-TW": {
+          "slug": "打小人咒語",
+          "canonical": "https://beatpetty.com/zh-TW/blog/打小人咒語"
+        },
+        "zh-Hans": {
+          "slug": "打小人咒语",
+          "canonical": "https://beatpetty.com/zh-Hans/blog/打小人咒语"
+        },
+        "ko": {
+          "slug": "jeoju-culture-complete-guide",
+          "canonical": "https://beatpetty.com/ko/blog/jeoju-culture-complete-guide"
+        },
+        "th": {
+          "slug": "sai-mu-must-try-chinese-ritual",
+          "canonical": "https://beatpetty.com/th/blog/sai-mu-must-try-chinese-ritual"
+        },
+        "es": {
+          "slug": "hechizo-de-alejamiento",
+          "canonical": "https://beatpetty.com/es/blog/hechizo-de-alejamiento"
+        },
+        "pt-BR": {
+          "slug": "como-fazer-simpatia-chinesa-dai-siu-yan",
+          "canonical": "https://beatpetty.com/pt-BR/blog/como-fazer-simpatia-chinesa-dai-siu-yan"
+        },
+        "fr": {
+          "slug": "comment-maudire-quelquun",
+          "canonical": "https://beatpetty.com/fr/blog/comment-maudire-quelquun"
+        }
+      }
+    },
+    {
+      "id": "curse-symptoms",
+      "locales": {
+        "en": {
+          "slug": "how-to-remove-a-curse",
+          "canonical": "https://beatpetty.com/en/blog/how-to-remove-a-curse"
+        },
+        "zh-TW": {
+          "slug": "小人作祟的徵兆",
+          "canonical": "https://beatpetty.com/zh-TW/blog/小人作祟的徵兆"
+        },
+        "zh-Hans": {
+          "slug": "小人作祟的征兆",
+          "canonical": "https://beatpetty.com/zh-Hans/blog/小人作祟的征兆"
+        },
+        "ja": {
+          "slug": "noroi-signs-checklist",
+          "canonical": "https://beatpetty.com/ja/blog/noroi-signs-checklist"
+        },
+        "ko": {
+          "slug": "jeoju-symptoms-and-removal",
+          "canonical": "https://beatpetty.com/ko/blog/jeoju-symptoms-and-removal"
+        },
+        "th": {
+          "slug": "khunsai-signs-you-are-cursed",
+          "canonical": "https://beatpetty.com/th/blog/khunsai-signs-you-are-cursed"
+        },
+        "es": {
+          "slug": "senales-estas-maldito",
+          "canonical": "https://beatpetty.com/es/blog/senales-estas-maldito"
+        },
+        "pt-BR": {
+          "slug": "sinais-trabalho-feito-como-desfazer",
+          "canonical": "https://beatpetty.com/pt-BR/blog/sinais-trabalho-feito-como-desfazer"
+        },
+        "vi": {
+          "slug": "dau-hieu-bi-trung-bua-ngai",
+          "canonical": "https://beatpetty.com/vi/blog/dau-hieu-bi-trung-bua-ngai"
+        },
+        "fr": {
+          "slug": "signes-malediction-jeter-un-sort",
+          "canonical": "https://beatpetty.com/fr/blog/signes-malediction-jeter-un-sort"
+        }
+      }
+    },
+    {
+      "id": "bad-luck-cleansing",
+      "locales": {
+        "en": {
+          "slug": "how-to-get-rid-of-bad-luck",
+          "canonical": "https://beatpetty.com/en/blog/how-to-get-rid-of-bad-luck"
+        },
+        "zh-TW": {
+          "slug": "去霉運方法",
+          "canonical": "https://beatpetty.com/zh-TW/blog/去霉運方法"
+        },
+        "zh-Hans": {
+          "slug": "去霉运方法",
+          "canonical": "https://beatpetty.com/zh-Hans/blog/去霉运方法"
+        },
+        "ja": {
+          "slug": "noroi-gaeshi-protection",
+          "canonical": "https://beatpetty.com/ja/blog/noroi-gaeshi-protection"
+        },
+        "ko": {
+          "slug": "aekun-remove-method-fengshui",
+          "canonical": "https://beatpetty.com/ko/blog/aekun-remove-method-fengshui"
+        },
+        "th": {
+          "slug": "kae-rangkwan-7-rituals",
+          "canonical": "https://beatpetty.com/th/blog/kae-rangkwan-7-rituals"
+        },
+        "es": {
+          "slug": "limpia-de-maleficio",
+          "canonical": "https://beatpetty.com/es/blog/limpia-de-maleficio"
+        },
+        "pt-BR": {
+          "slug": "como-limpar-energia-negativa-7-metodos",
+          "canonical": "https://beatpetty.com/pt-BR/blog/como-limpar-energia-negativa-7-metodos"
+        },
+        "vi": {
+          "slug": "cach-xa-xui-hieu-qua",
+          "canonical": "https://beatpetty.com/vi/blog/cach-xa-xui-hieu-qua"
+        },
+        "fr": {
+          "slug": "desenvoutement-briser-malediction",
+          "canonical": "https://beatpetty.com/fr/blog/desenvoutement-briser-malediction"
+        }
+      }
+    },
+    {
+      "id": "global-curse-comparison",
+      "locales": {
+        "en": {
+          "slug": "what-is-black-magic",
+          "canonical": "https://beatpetty.com/en/blog/what-is-black-magic"
+        },
+        "zh-TW": {
+          "slug": "詛咒術大比較",
+          "canonical": "https://beatpetty.com/zh-TW/blog/詛咒術大比較"
+        },
+        "zh-Hans": {
+          "slug": "诅咒术大比较",
+          "canonical": "https://beatpetty.com/zh-Hans/blog/诅咒术大比较"
+        },
+        "ja": {
+          "slug": "world-curse-rituals",
+          "canonical": "https://beatpetty.com/ja/blog/world-curse-rituals"
+        },
+        "ko": {
+          "slug": "world-curse-rituals-top-5",
+          "canonical": "https://beatpetty.com/ko/blog/world-curse-rituals-top-5"
+        },
+        "th": {
+          "slug": "legendary-curse-rituals-asia",
+          "canonical": "https://beatpetty.com/th/blog/legendary-curse-rituals-asia"
+        },
+        "es": {
+          "slug": "santeria-vudu-curanderismo",
+          "canonical": "https://beatpetty.com/es/blog/santeria-vudu-curanderismo"
+        },
+        "pt-BR": {
+          "slug": "magia-popular-ao-redor-do-mundo",
+          "canonical": "https://beatpetty.com/pt-BR/blog/magia-popular-ao-redor-do-mundo"
+        },
+        "vi": {
+          "slug": "bua-ngai-viet-nam-vs-da-tieu-nhan",
+          "canonical": "https://beatpetty.com/vi/blog/bua-ngai-viet-nam-vs-da-tieu-nhan"
+        },
+        "fr": {
+          "slug": "vaudou-malediction-afrique-haiti",
+          "canonical": "https://beatpetty.com/fr/blog/vaudou-malediction-afrique-haiti"
+        }
+      }
+    },
+    {
+      "id": "revenge-curses",
+      "locales": {
+        "en": {
+          "slug": "revenge-spells",
+          "canonical": "https://beatpetty.com/en/blog/revenge-spells"
+        },
+        "ja": {
+          "slug": "noroi-daikou-investigation",
+          "canonical": "https://beatpetty.com/ja/blog/noroi-daikou-investigation"
+        },
+        "es": {
+          "slug": "rituales-de-maldicion",
+          "canonical": "https://beatpetty.com/es/blog/rituales-de-maldicion"
+        },
+        "pt-BR": {
+          "slug": "simpatia-para-afastar-inimigos-ritual-chines",
+          "canonical": "https://beatpetty.com/pt-BR/blog/simpatia-para-afastar-inimigos-ritual-chines"
+        },
+        "fr": {
+          "slug": "sort-de-vengeance-rituels-malediction",
+          "canonical": "https://beatpetty.com/fr/blog/sort-de-vengeance-rituels-malediction"
+        }
+      }
+    },
+    {
+      "id": "protection-against-curses",
+      "locales": {
+        "en": {
+          "slug": "hex-spells-curses",
+          "canonical": "https://beatpetty.com/en/blog/hex-spells-curses"
+        },
+        "ko": {
+          "slug": "aekmagi-vs-dasiyanen-comparison",
+          "canonical": "https://beatpetty.com/ko/blog/aekmagi-vs-dasiyanen-comparison"
+        },
+        "th": {
+          "slug": "mor-phi-recommended-chants",
+          "canonical": "https://beatpetty.com/th/blog/mor-phi-recommended-chants"
+        },
+        "pt-BR": {
+          "slug": "protecao-contra-inveja-energia-ruim",
+          "canonical": "https://beatpetty.com/pt-BR/blog/protecao-contra-inveja-energia-ruim"
+        },
+        "vi": {
+          "slug": "cach-hoa-giai-bua-ngai-tai-nha",
+          "canonical": "https://beatpetty.com/vi/blog/cach-hoa-giai-bua-ngai-tai-nha"
+        },
+        "fr": {
+          "slug": "rituel-protection-magie-noire",
+          "canonical": "https://beatpetty.com/fr/blog/rituel-protection-magie-noire"
+        }
+      }
+    },
+    {
+      "id": "tai-sui-resolution",
+      "locales": {
+        "zh-TW": {
+          "slug": "犯太歲化解",
+          "canonical": "https://beatpetty.com/zh-TW/blog/犯太歲化解"
+        },
+        "zh-Hans": {
+          "slug": "犯太岁化解",
+          "canonical": "https://beatpetty.com/zh-Hans/blog/犯太岁化解"
+        }
+      }
+    },
+    {
+      "id": "evil-eye-protection",
+      "locales": {
+        "en": {
+          "slug": "evil-eye-protection",
+          "canonical": "https://beatpetty.com/en/blog/evil-eye-protection"
+        },
+        "es": {
+          "slug": "mal-de-ojo",
+          "canonical": "https://beatpetty.com/es/blog/mal-de-ojo"
+        }
+      }
+    },
+    {
+      "id": "voodoo-magic-curses",
+      "locales": {
+        "en": {
+          "slug": "voodoo-magic-curses",
+          "canonical": "https://beatpetty.com/en/blog/voodoo-magic-curses"
+        }
+      }
+    },
+    {
+      "id": "korean-musok",
+      "locales": {
+        "ko": {
+          "slug": "musok-curse-tradition-korea",
+          "canonical": "https://beatpetty.com/ko/blog/musok-curse-tradition-korea"
+        }
+      }
+    },
+    {
+      "id": "thai-longkhrao",
+      "locales": {
+        "th": {
+          "slug": "longkhrao-vs-da-siu-yan",
+          "canonical": "https://beatpetty.com/th/blog/longkhrao-vs-da-siu-yan"
+        }
+      }
+    },
+    {
+      "id": "latin-american-brujeria",
+      "locales": {
+        "es": {
+          "slug": "brujeria-america-latina",
+          "canonical": "https://beatpetty.com/es/blog/brujeria-america-latina"
+        }
+      }
+    },
+    {
+      "id": "brazilian-despacho",
+      "locales": {
+        "pt-BR": {
+          "slug": "despacho-encruzilhada-origens-significado",
+          "canonical": "https://beatpetty.com/pt-BR/blog/despacho-encruzilhada-origens-significado"
+        }
+      }
+    },
+    {
+      "id": "vietnamese-bua-ngai",
+      "locales": {
+        "vi": {
+          "slug": "bua-ngai-la-gi",
+          "canonical": "https://beatpetty.com/vi/blog/bua-ngai-la-gi"
+        }
+      }
+    },
+    {
+      "id": "ghost-month-taboos",
+      "locales": {
+        "zh-TW": {
+          "slug": "鬼月禁忌與化解",
+          "canonical": "https://beatpetty.com/zh-TW/blog/鬼月禁忌與化解"
+        },
+        "zh-Hans": {
+          "slug": "鬼月禁忌与化解",
+          "canonical": "https://beatpetty.com/zh-Hans/blog/鬼月禁忌与化解"
+        },
+        "vi": {
+          "slug": "thang-co-hon-cam-ky-xa-xui",
+          "canonical": "https://beatpetty.com/vi/blog/thang-co-hon-cam-ky-xa-xui"
+        }
+      }
+    },
+    {
+      "id": "jingzhe-da-siu-yan",
+      "locales": {
+        "zh-TW": {
+          "slug": "驚蟄打小人攻略",
+          "canonical": "https://beatpetty.com/zh-TW/blog/驚蟄打小人攻略"
+        },
+        "zh-Hans": {
+          "slug": "惊蛰打小人攻略",
+          "canonical": "https://beatpetty.com/zh-Hans/blog/惊蛰打小人攻略"
+        }
+      }
+    },
+    {
+      "id": "goose-neck-bridge",
+      "locales": {
+        "zh-TW": {
+          "slug": "鵝頸橋打小人",
+          "canonical": "https://beatpetty.com/zh-TW/blog/鵝頸橋打小人"
+        },
+        "zh-Hans": {
+          "slug": "鹅颈桥打小人",
+          "canonical": "https://beatpetty.com/zh-Hans/blog/鹅颈桥打小人"
+        }
+      }
+    },
+    {
+      "id": "hex-action",
+      "locales": {
+        "en": {
+          "slug": "how-to-hex-someone",
+          "canonical": "https://beatpetty.com/en/blog/how-to-hex-someone"
+        }
+      }
+    },
+    {
+      "id": "curse-in-islam",
+      "locales": {
+        "en": {
+          "slug": "curse-in-islam",
+          "canonical": "https://beatpetty.com/en/blog/curse-in-islam"
+        }
+      }
+    },
+    {
+      "id": "curse-online",
+      "locales": {
+        "en": {
+          "slug": "curse-someone-online",
+          "canonical": "https://beatpetty.com/en/blog/curse-someone-online"
+        }
+      }
+    },
+    {
+      "id": "voodoo-doll",
+      "locales": {
+        "en": {
+          "slug": "voodoo-doll",
+          "canonical": "https://beatpetty.com/en/blog/voodoo-doll"
+        },
+        "es": {
+          "slug": "muneco-vudu",
+          "canonical": "https://beatpetty.com/es/blog/muneco-vudu"
+        },
+        "pt-BR": {
+          "slug": "boneco-de-vudu",
+          "canonical": "https://beatpetty.com/pt-BR/blog/boneco-de-vudu"
+        },
+        "fr": {
+          "slug": "poupee-vaudou",
+          "canonical": "https://beatpetty.com/fr/blog/poupee-vaudou"
+        }
+      }
+    },
+    {
+      "id": "freezer-spell",
+      "locales": {
+        "en": {
+          "slug": "freezer-spell",
+          "canonical": "https://beatpetty.com/en/blog/freezer-spell"
+        },
+        "es": {
+          "slug": "hechizo-del-congelador",
+          "canonical": "https://beatpetty.com/es/blog/hechizo-del-congelador"
+        }
+      }
+    }
+  ]
+}
